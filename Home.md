@@ -1,3 +1,3 @@
 Welcome to the ArduinoRoboter wiki!
 
-![](blob:http://imgur.com/dddf01c0-267d-4c09-834a-a86b3772f963)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/lcmeL"><a href="//imgur.com/lcmeL"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
