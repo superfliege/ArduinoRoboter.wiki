@@ -1,17 +1,13 @@
 Welcome to the ArduinoRoboter wiki!
 
-
 Included Hardware
-
-Arduino Uno
-2 Motors
-1 Ultrsensonis sensor
-1 Servo Motor
-I will upload a picture for you early.
+* Arduino Uno
+* 2 Motors
+* 1 ultrasonic sensor
+* 1 Servo Motor
 
 Todo
-
- First working robot drive
- Uploud documentation on github
+* First working robot drive
+* Uploud documentation on github
 
 ![robotpicture](http://i.imgur.com/g0tb4VV.jpg)
