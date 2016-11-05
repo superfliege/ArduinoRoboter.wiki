@@ -2,6 +2,7 @@ Welcome to the ArduinoRoboter wiki!
 
 Included Hardware
 * Arduino Uno
+* Arduiono Motor Shield R3
 * 2 Motors
 * 1 ultrasonic sensor
 * 1 Servo Motor
