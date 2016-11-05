@@ -1,5 +1,7 @@
 Welcome to the ArduinoRoboter wiki!
 
+![robotpicture](http://i.imgur.com/g0tb4VV.jpg)
+
 Included Hardware
 * Arduino Uno [https://www.amazon.de/Arduino-Uno-Rev-3-Mikrocontroller-Board/dp/B008GRTSV6/ref=sr_1_3?ie=UTF8&qid=1478321699&sr=8-3&keywords=arduino+uno](Amazon Link)
 * Arduiono Motor Shield R3 [https://www.amazon.de/Arduino-Motor-Shield-Smart-Projects/dp/3645651896/ref=sr_1_7?ie=UTF8&qid=1478321830&sr=8-7&keywords=arduino+motor+shield](Amazon Link)
@@ -12,5 +14,5 @@ Total costs: ~~60€
 Todo
 * First working robot drive
 * Uploud documentation on github
+* many more :)
 
-![robotpicture](http://i.imgur.com/g0tb4VV.jpg)
